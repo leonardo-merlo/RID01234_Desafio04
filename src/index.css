@@ -102,7 +102,7 @@ p {
   left: 0;
   right: 0;
   height: 3px;
-  background: #39b8ff;
+  background: #667eea;
   opacity: 0.5;
   z-index: 1;
 }
@@ -135,7 +135,7 @@ p {
   width: 10px;
   height: 10px;
   background: #fff;
-  border: 2px solid #39b8ff;
+  border: 2px solid #667eea;
   border-radius: 50%;
   position: absolute;
   left: 50%;

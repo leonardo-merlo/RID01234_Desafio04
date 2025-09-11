@@ -5,25 +5,25 @@ export default function Timeline() {
             <div className="timeline-item">
                 <div className="timeline-year">2018</div>
                 <div className="py-1 px-2.5 rounded-lg text-sm text-white dark:text-black min-h-16">
-                    Comecei a atuar como consultor e líder de RH em empresas de tecnologia disruptivas.
+                   Started as an HR consultant and team leader in high-growth, disruptive tech companies, driving talent strategies and organizational growth.
                 </div>
             </div>
             <div className="timeline-item">
                 <div className="timeline-year">2024</div>
                 <div className="py-1 px-2.5 rounded-lg text-sm text-white dark:text-black min-h-16">
-                    Como líder de RH e sócio, concluí a venda bem sucedida de uma startup pioneira na gestão de equities.
+                    As HR leader and partner, successfully led the acquisition of a pioneering equity management startup, aligning operational and strategic goals.
                 </div>
             </div>
             <div className="timeline-item">
                 <div className="timeline-year">Jan/2025</div>
                 <div className="py-1 px-2.5 rounded-lg text-sm text-white dark:text-black min-h-16">
-                    Iniciei minha transição de carreira para trabalhar mais próximo de tecnologias e soluções inovadoras.
+                    Initiated a strategic career transition toward software development, focusing on modern web technologies and innovative digital solutions.
                 </div>
             </div>
             <div className="timeline-item">
                 <div className="timeline-year">Set/2025</div>
                 <div className="py-1 px-2.5 rounded-lg text-sm text-white dark:text-black min-h-16">
-                    Concluí a formação de Programador Fullstack na Escola DNC e desenvolvi +10 projetos!
+                    Completed Fullstack Developer training at Escola DNC, delivering over 10 real-world projects spanning frontend, backend, and fullstack applications.
                 </div>
             </div>
         </div>

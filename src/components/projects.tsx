@@ -9,23 +9,23 @@ import Projeto7 from "../assets/projeto7.png";
 export default function Projects() {
     return (
         <div id='projects' className="w-full px-8 py-8">
-            <h2 className="text-[#cde8ff] dark:text-black text-center md:text-left">Meus Projetos</h2>
-            <div className="grid grid-cols-2 sm:grid-cols-1 lg:grid-cols-3 gap-6 sm:gap-12 justify-items-center max-w-4xl mx-auto">
-                <div className="project-card flex flex-col gap-4 h-full justify-between bg-[#0F1624]
+            <h2 className="text-[#cde8ff] dark:text-black text-center md:text-left">Relevant Projects</h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-12 justify-items-center max-w-4xl mx-auto">
+                <div className="project-card flex flex-col gap-3 h-full justify-between bg-[#0F1624]
                     dark:bg-white shadow-[0_0_6px_1px_rgba(255,255,255,0.85)]
                     dark:shadow-[0_0_6px_1px_rgba(0,0,0,0.85)]">
-                    <img className="w-full h-1/4 rounded-lg border border-gray-200 dark:border-black" src= { Projeto3 } alt="Projeto 3" />
-                    <h3 className=" text-center text-white dark:text-black"> Board de Tarefas </h3>
-                    <p> Gerenciador de tarefas que permite adicionar, marcar como concluídas e remover. As tarefas são salvas no navegador após fechar a página. </p>
-                    <p> Ferramentas: <br/> HTML, CSS e JavaScript. </p>
+                    <img className="w-full h-28 sm:h-32 md:h-36 lg:h-40 rounded-lg border border-gray-200 dark:border-black object-cover" src= { Projeto3 } alt="Projeto 3" />
+                    <h3 className=" text-center text-white dark:text-black font-bold"> Task Manager </h3>
+                    <p> Task manager with drag-and-drop reordering, glassmorphism design, responsive layout, and local storage persistence. </p>
+                    <p> Tools: <br/> HTML5, CSS3, JavaScript, LocalStorage API </p>
                     <div className="flex items-center gap-6 py-2 justify-center md:justify-start">
                         <button
-                        onClick={() => window.open("https://rid218399-desafio03.netlify.app/", "_blank")}
+                        onClick={() => window.open("https://task-manager-leonardomerlo.netlify.app/", "_blank")}
                         className="bg-gradient-to-r from-[#13ADC7] via-[#6978D1] to-[#945DD6] 
                         text-white font-bold text-xs sm:text-sm md:text-base rounded-2xl px-8 py-2 
-                        hover:shadow-lg transition-shadow"> Clique aqui </button>
+                        hover:shadow-lg transition-shadow"> Open Project </button>
                         <a
-                        href="https://github.com/leonardo-merlo/RID218399_Desafio03"
+                        href="https://github.com/leonardo-merlo/Task-Manager"
                         target="_blank"
                         rel="noopener noreferrer"
                         >
@@ -33,21 +33,21 @@ export default function Projects() {
                         </a>
                     </div>
                 </div>
-                <div className="project-card flex flex-col gap-4 h-full justify-between bg-[#0F1624]
+                <div className="project-card flex flex-col gap-3 h-full justify-between bg-[#0F1624]
                     dark:bg-white shadow-[0_0_6px_1px_rgba(255,255,255,0.85)]
                     dark:shadow-[0_0_6px_1px_rgba(0,0,0,0.85)]">
-                    <img className="w-full h-1/4 rounded-lg border border-gray-200 dark:border-black" src= { Projeto2 } alt="Projeto 2" />
-                    <h3 className=" text-center text-white dark:text-black"> Blog responsivo </h3>
-                    <p> Página de notícias de tecnologia com header, conteúdo principal, barra lateral e footer. Foco em boas práticas de layout e responsividade. </p>
-                    <p> Ferramentas: <br/> HTML5, CSS3. </p>
+                    <img className="w-full h-28 sm:h-32 md:h-36 lg:h-40 rounded-lg border border-gray-200 dark:border-black object-cover" src= { Projeto2 } alt="Projeto 2" />
+                    <h3 className=" text-center text-white dark:text-black font-bold"> Full E-commerce </h3>
+                    <p> Full-featured e-commerce with authentication, shopping cart, checkout with Stripe, order management, and responsive modern UI. </p>
+                    <p> Tools: <br/> Next.js, TypeScript, Tailwind CSS, PostgreSQL, Drizzle, Better Auth, Stripe, Google OAuth </p>
                     <div className="flex items-center gap-6 py-2 justify-center md:justify-start">
                         <button
-                        onClick={() => window.open("https://rid218399-desafio02.netlify.app/", "_blank")}
+                        onClick={() => window.open("https://dev-wear-ecommerce.netlify.app/", "_blank")}
                         className="bg-gradient-to-r from-[#13ADC7] via-[#6978D1] to-[#945DD6] 
                         text-white font-bold text-xs sm:text-sm md:text-base rounded-2xl px-8 py-2 
-                        hover:shadow-lg transition-shadow"> Clique aqui </button>
+                        hover:shadow-lg transition-shadow"> Open Project </button>
                         <a
-                        href="https://github.com/leonardo-merlo/RID218399_Desafio02"
+                        href="https://github.com/leonardo-merlo/Dev-Wear-E-commerce"
                         target="_blank"
                         rel="noopener noreferrer"
                         >
@@ -55,21 +55,21 @@ export default function Projects() {
                         </a>
                     </div>
                 </div>
-                <div className="project-card flex flex-col gap-4 h-full justify-between bg-[#0F1624]
+                <div className="project-card flex flex-col gap-3 h-full justify-between bg-[#0F1624]
                     dark:bg-white shadow-[0_0_6px_1px_rgba(255,255,255,0.85)]
                     dark:shadow-[0_0_6px_1px_rgba(0,0,0,0.85)]">
-                    <img className="w-full h-1/4 rounded-lg border border-gray-200 dark:border-black" src= { Projeto1 } alt="Projeto 1" />
-                    <h3 className=" text-center text-white dark:text-black"> Landing Page </h3>
-                    <p> Landing Page básica sobre um escritório de arquitetura com informações detalhadas e formulário para contato. </p>
-                    <p> Ferramentas: <br/> HTML5, CSS3. </p>
+                    <img className="w-full h-28 sm:h-32 md:h-36 lg:h-40 rounded-lg border border-gray-200 dark:border-black object-cover" src= { Projeto1 } alt="Projeto 1" />
+                    <h3 className=" text-center text-white dark:text-black font-bold"> Personal AI Chef </h3>
+                    <p> AI-powered recipe generator that creates personalized recipes, with responsive UI and real-time automation. </p>
+                    <p> Tools: <br/> React, TypeScript, N8N, Spoonacular API </p>
                     <div className="flex items-center gap-6 py-2 justify-center md:justify-start">
                         <button
-                        onClick={() => window.open("https://architectoffice.netlify.app/", "_blank")}
+                        onClick={() => window.open("https://ai-personal-chef.netlify.app/", "_blank")}
                         className="bg-gradient-to-r from-[#13ADC7] via-[#6978D1] to-[#945DD6] 
                         text-white font-bold text-xs sm:text-sm md:text-base rounded-2xl px-8 py-2 
-                        hover:shadow-lg transition-shadow"> Clique aqui </button>
+                        hover:shadow-lg transition-shadow"> Open Project </button>
                         <a
-                        href="https://github.com/leonardo-merlo/RID218399_Desafio01"
+                        href="https://github.com/leonardo-merlo/AI-Personal-Chef"
                         target="_blank"
                         rel="noopener noreferrer"
                         >
@@ -77,23 +77,21 @@ export default function Projects() {
                         </a>
                     </div>
                 </div>
-                <div className="project-card flex flex-col gap-4 h-full justify-between bg-[#0F1624]
+                <div className="project-card flex flex-col gap-3 h-full justify-between bg-[#0F1624]
                     dark:bg-white shadow-[0_0_6px_1px_rgba(255,255,255,0.85)]
                     dark:shadow-[0_0_6px_1px_rgba(0,0,0,0.85)]">
-                    <img className="w-full h-1/4 rounded-lg border border-gray-200 dark:border-black" src= { Projeto5 } alt="Projeto 5" />
-                    <h3 className=" text-center text-white dark:text-black"> API de Livros </h3>
-                    <p > API em Node.js para gerenciar livros com CRUD completo (cadastro, edição, listagem e exclusão). Inclui validações e endpoints RESTful simples e diretos. </p>
-                    <p> Ferramentas: <br/> Node.js, Typescript, Express, UUID, CORS, Zod. </p>
+                    <img className="w-full h-28 sm:h-32 md:h-36 lg:h-40 rounded-lg border border-gray-200 dark:border-black object-cover" src= { Projeto5 } alt="Projeto 5" />
+                    <h3 className=" text-center text-white dark:text-black font-bold"> Digital Library </h3>
+                    <p > RESTful API for managing books with CRUD operations, validation, and unique ID generation, integrated with a frontend for testing. </p>
+                    <p> Tools: <br/> Node.js, Typescript, Express, UUID, CORS, Zod. </p>
                     <div className="flex items-center gap-6 py-2 justify-center md:justify-start">
                         <button
-                        disabled
-                        className="bg-gray-500 text-white font-bold text-xs sm:text-sm md:text-base 
-                                        rounded-2xl px-8 py-2 opacity-50 cursor-not-allowed"
-                        >
-                            Indisponível
-                        </button>
+                        onClick={() => window.open("https://digital-library-leonardomerlo.netlify.app/", "_blank")}
+                        className="bg-gradient-to-r from-[#13ADC7] via-[#6978D1] to-[#945DD6] 
+                        text-white font-bold text-xs sm:text-sm md:text-base rounded-2xl px-8 py-2 
+                        hover:shadow-lg transition-shadow"> Open Project </button>
                         <a
-                        href="https://github.com/leonardo-merlo/RID218399_Desafio05"
+                        href="https://github.com/leonardo-merlo/Digital-Library"
                         target="_blank"
                         rel="noopener noreferrer"
                         >
@@ -101,23 +99,21 @@ export default function Projects() {
                         </a>
                     </div>
                 </div>
-                <div className="project-card flex flex-col gap-4 h-full justify-between bg-[#0F1624]
+                <div className="project-card flex flex-col gap-3 h-full justify-between bg-[#0F1624]
                     dark:bg-white shadow-[0_0_6px_1px_rgba(255,255,255,0.85)]
                     dark:shadow-[0_0_6px_1px_rgba(0,0,0,0.85)]">
-                    <img className="w-full h-1/4 rounded-lg border border-gray-200 dark:border-black" src= { Projeto6 } alt="Projeto 6" />
-                    <h3 className=" text-center text-white dark:text-black"> API de Ecommerce </h3>
-                    <p> API com Node.js e Prisma para gerenciar clientes, produtos, pedidos e estoque. Suporta operações CRUD, integração com banco de dados e testes via Insomnia/Postman. </p>
-                    <p> Ferramentas: <br/> Node.js, TypeScript, Express, Prisma, Zod. </p>
+                    <img className="w-full h-28 sm:h-32 md:h-36 lg:h-40 rounded-lg border border-gray-200 dark:border-black object-cover" src= { Projeto6 } alt="Projeto 6" />
+                    <h3 className=" text-center text-white dark:text-black font-bold"> E-commerce Backend </h3>
+                    <p> Robust RESTful API for e-commerce with customers, products, stock, orders, and sales management, including validation and relational database design. </p>
+                    <p> Tools: <br/> Node.js, Express, TypeScript, Prisma, PostgreSQL, Zod </p>
                     <div className="flex items-center gap-6 py-2 justify-center md:justify-start">
                         <button
-                        disabled
-                        className="bg-gray-500 text-white font-bold text-xs sm:text-sm md:text-base 
-                                        rounded-2xl px-8 py-2 opacity-50 cursor-not-allowed"
-                        >
-                            Indisponível
-                        </button>
+                        onClick={() => window.open("https://apis-ecommerce.netlify.app/clientes", "_blank")}
+                        className="bg-gradient-to-r from-[#13ADC7] via-[#6978D1] to-[#945DD6] 
+                        text-white font-bold text-xs sm:text-sm md:text-base rounded-2xl px-8 py-2 
+                        hover:shadow-lg transition-shadow"> Open Project </button>
                         <a
-                        href="https://github.com/leonardo-merlo/RID218399_Desafio06"
+                        href="https://github.com/leonardo-merlo/APIs-Ecommerce-Backend"
                         target="_blank"
                         rel="noopener noreferrer"
                         >
@@ -125,23 +121,21 @@ export default function Projects() {
                         </a>
                     </div>
                 </div>
-                <div className="project-card flex flex-col gap-4 h-full justify-between bg-[#0F1624]
+                <div className="project-card flex flex-col gap-3 h-full justify-between bg-[#0F1624]
                     dark:bg-white shadow-[0_0_6px_1px_rgba(255,255,255,0.85)]
                     dark:shadow-[0_0_6px_1px_rgba(0,0,0,0.85)]">
-                    <img className="w-full h-1/4 rounded-lg border border-gray-200 dark:border-black" src= { Projeto7 } alt="Projeto 7" />
-                    <h3 className=" text-center text-white dark:text-black"> API com NestJS </h3>
-                    <p> API RESTful em NestJS com MySQL e JWT para autenticação. Estruturada em módulos, controladores e serviços, com validação de dados usando Zod. </p>
-                    <p> Ferramentas: <br/> NestJS, TypeScript, MySQL, Express, TypeORM, JWT, Zod. </p>
+                    <img className="w-full h-28 sm:h-32 md:h-36 lg:h-40 rounded-lg border border-gray-200 dark:border-black object-cover" src= { Projeto7 } alt="Projeto 7" />
+                    <h3 className=" text-center text-white dark:text-black font-bold"> User Management </h3>
+                    <p> NestJS-based user management system with JWT authentication, CRUD operations, password encryption, validation, and MySQL integration. </p>
+                    <p> Tools: <br/> NestJS, TypeScript, MySQL, TypeORM, JWT, bcrypt </p>
                     <div className="flex items-center gap-6 py-2 justify-center md:justify-start">
                         <button
-                        disabled
-                        className="bg-gray-500 text-white font-bold text-xs sm:text-sm md:text-base 
-                                        rounded-2xl px-8 py-2 opacity-50 cursor-not-allowed"
-                        >
-                            Indisponível
-                        </button>
+                        onClick={() => window.open("https://user-management-system-production-829f.up.railway.app/", "_blank")}
+                        className="bg-gradient-to-r from-[#13ADC7] via-[#6978D1] to-[#945DD6] 
+                        text-white font-bold text-xs sm:text-sm md:text-base rounded-2xl px-8 py-2 
+                        hover:shadow-lg transition-shadow"> Open Project </button>
                         <a
-                        href="https://github.com/leonardo-merlo/RID218399_Desafio07"
+                        href="https://github.com/leonardo-merlo/User-Management-System"
                         target="_blank"
                         rel="noopener noreferrer"
                         >

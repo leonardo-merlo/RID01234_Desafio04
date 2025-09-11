@@ -1,12 +1,13 @@
-# Portfólio Profissional
-Este é um portfólio profissional desenvolvido como projeto do curso da DNC. O objetivo do projeto é apresentar minhas habilidades, experiências e projetos anteriores de forma clara, moderna e responsiva.
+# Professional Portfolio
 
-## Tecnologias
-- React
+This portfolio showcases my skills, experience, and projects in a clear, modern, and responsive way, highlighting my work as a Fullstack developer.
+
+## Technologies
+- React.js
 - Tailwind CSS
-- Hooks do React (useState, useEffect, ContextAPI)
+- React Hooks (useState, useEffect, ContextAPI)
 
-## Funcionalidades
-- Layout responsivo baseado em template do Figma
-- Seções> Sobre mim, timeline, projetos, ferramentas, habilidades e contato
-- Componente interativo Dark-mode utilizando hooks do React
+## Features
+- Responsive layout inspired by Figma design
+- Sections: About Me, Timeline, Projects, Skills & Tools, and Contact
+- Interactive dark mode using React Hooks
