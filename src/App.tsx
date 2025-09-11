@@ -6,7 +6,6 @@ import Projects from "./components/projects";
 import Tools from "./components/tools";
 import Timeline from "./components/timeline";
 import Footer from "./components/footer";
-import Skills from "./components/skills";
 
 function App() {
   const [darkMode, setDarkMode] = useState(true);
